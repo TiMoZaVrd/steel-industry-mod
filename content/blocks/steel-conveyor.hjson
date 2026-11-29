@@ -1,0 +1,14 @@
+type: Conveyor
+name: Стальной конвейер
+description: Укрепленный конвейер из стали. В полтора раза быстрее титанового и обладает повышенной прочностью.
+health: 120
+speed: 0.12
+displayedSpeed: 16.5
+
+requirements: [
+  steel/1
+  iron/1
+]
+
+category: distribution
+research: titanium-conveyor

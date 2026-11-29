@@ -1,0 +1,25 @@
+type: ConsumeGenerator
+name: Пневмо-турбина
+description: Преобразует давление сжатого воздуха в электроэнергию. Позволяет питать удалённые посты без протяжки длинных линий электропередач.
+size: 2
+powerProduction: 8.0
+hasLiquids: true
+liquidCapacity: 30
+generateEffect: generatespark
+
+consumes: {
+  liquid: {
+    liquid: air
+    amount: 0.2
+  }
+}
+
+requirements: [
+  copper/50
+  lead/40
+  iron/30
+  steel/20
+]
+
+category: power
+research: air-collector

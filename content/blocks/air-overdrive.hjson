@@ -1,0 +1,29 @@
+type: OverdriveProjector
+name: Пневмо-нагнетатель
+description: Подаёт обогащённый сжатый воздух на соседние механизмы, ускоряя работу заводов, буров и турелей на 60%.
+health: 600
+size: 2
+range: 80
+speedBoost: 1.6
+hasPower: true
+hasLiquids: true
+hasItems: false
+baseColor: a8e4ff
+
+consumes: {
+  power: 3.5
+  liquid: {
+    liquid: air
+    amount: 0.15
+  }
+}
+
+requirements: [
+  lead/80
+  titanium/60
+  steel/35
+  silicon/45
+]
+
+category: effect
+research: overdrive-projector

@@ -1,0 +1,33 @@
+type: ItemTurret
+name: Стальной пулемёт
+description: Скорострельная турель, стреляющая тяжелыми стальными бронебойными пулями.
+health: 800
+size: 2
+reload: 15
+range: 180
+rotateSpeed: 6
+shootSound: shootBig
+
+ammoTypes: {
+  steel: {
+    type: BasicBulletType
+    speed: 6
+    damage: 38
+    width: 9
+    height: 12
+    lifetime: 30
+    frontColor: d0dce6
+    backColor: 7a8b99
+    shootEffect: shootSmall
+    smokeEffect: shootSmallSmoke
+  }
+}
+
+requirements: [
+  copper/50
+  titanium/30
+  steel/25
+]
+
+category: turret
+research: duo

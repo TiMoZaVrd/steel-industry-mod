@@ -1,0 +1,28 @@
+type: GenericCrafter
+name: Кремниевый находчик
+description: Массивный электродуговой комплекс. Выделяет чистый кремний напрямую из большого количества песка за счёт колоссальных затрат электроэнергии.
+size: 5
+hasPower: true
+hasItems: true
+itemCapacity: 40
+craftTime: 30
+craftEffect: smeltsmoke
+updateEffect: generatespark
+
+consumes: {
+  power: 30.0
+  items: [
+    sand/6
+  ]
+}
+
+outputItem: silicon/4
+
+requirements: [
+  steel/100
+  iron/300
+  thorium/50
+]
+
+category: production
+research: silicon-crucible

@@ -1,0 +1,16 @@
+type: Door
+name: Закалённая стальная дверь
+description: Бронированный шлюз из закалённой стали. В пять раз прочнее обычных дверей, открывается по нажатию.
+health: 8000
+size: 1
+armor: 10
+openfx: dooropen
+closefx: doorclose
+
+requirements: [
+  hardened-steel/6
+  silicon/4
+]
+
+category: defense
+research: hardened-steel-wall 

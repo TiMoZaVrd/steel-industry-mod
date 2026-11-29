@@ -1,0 +1,13 @@
+type: Wall
+name: Большая стальная стена
+description: Массивная укрепленная стена из стали. Выдерживает тяжелый обстрел.
+health: 7600
+size: 2
+armor: 6
+
+requirements: [
+  steel/24
+]
+
+category: defense
+research: steel-wall

@@ -1,0 +1,54 @@
+type: GenericCrafter
+name: Воздухособиратель
+description: Компрессорная установка, забирающая воздух из атмосферы и сжимающая его для подачи в трубопроводы.
+size: 2
+hasPower: true
+hasLiquids: true
+liquidCapacity: 40
+craftTime: 60
+updateEffect: generatespark
+
+drawer: {
+  type: DrawMulti
+  drawers: [
+    {
+      type: DrawDefault
+    }
+    {
+      type: DrawRegion
+      suffix: -rotator
+      x: -4
+      y: -4
+      spinSprite: true
+      rotateSpeed: 8
+    }
+    {
+      type: DrawRegion
+      suffix: -rotator
+      x: 4
+      y: -4
+      spinSprite: true
+      rotateSpeed: -8
+    }
+  ]
+}
+
+consumes: {
+  power: 1.2
+}
+
+outputLiquid: {
+  liquid: air
+  amount: 0.25
+}
+
+requirements: [
+  copper/40
+  lead/40
+  titanium/30
+  silicon/15
+  steel/8
+]
+
+category: production
+research: mechanical-pump

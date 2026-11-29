@@ -1,0 +1,40 @@
+type: mech
+name: Стальной Страж
+description: Усиленный штурмовой мех со стальной бронёй. Выжигает врагов на ближней дистанции спаренными огнемётами.
+speed: 0.58
+hitSize: 10
+health: 950
+armor: 7
+rotateSpeed: 3.2
+commandLimit: 6
+
+weapons: [
+  {
+    name: steel-mech-flamer
+    top: false
+    x: 5
+    y: 1
+    reload: 9
+    recoil: 1
+    ejectEffect: none
+    shootSound: flame
+    bullet: {
+      type: BulletType
+      speed: 4.1
+      damage: 28
+      lifetime: 24
+      hitSize: 8
+      pierce: true
+      pierceBuilding: true
+      status: burning
+      statusDuration: 240
+      shootEffect: shootSmallFlame
+      hitEffect: hitFlameSmall
+      despawnEffect: none
+      keepVelocity: false
+      hittable: false
+    }
+  }
+]
+
+research: mace

@@ -1,0 +1,6 @@
+name: "my-mod"
+displayName: "Мой первый мод"
+author: "Ваше Имя"
+description: "Описание моего мода."
+version: "1.0"
+minGameVersion: "146"

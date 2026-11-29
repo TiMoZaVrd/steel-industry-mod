@@ -1,0 +1,6 @@
+name: Сталь
+description: Прочный сплав титана и угля. Используется в продвинутом строительстве.
+color: 8a9ba8
+hardness: 3
+cost: 1.5
+research: titanium

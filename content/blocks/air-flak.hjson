@@ -1,0 +1,55 @@
+type: ItemTurret
+name: Шквал
+description: Тяжёлая зенитная турель с пневматическим досылателем. Подача сжатого воздуха многократно увеличивает темп стрельбы.
+health: 1550
+size: 3
+reload: 24
+range: 240
+rotateSpeed: 5.5
+coolantMultiplier: 1.8
+shootSound: shootBig
+
+consumes: {
+  coolant: {
+    amount: 0.2
+  }
+}
+
+ammoTypes: {
+  iron: {
+    type: FlakBulletType
+    speed: 7
+    damage: 18
+    splashDamage: 42
+    splashDamageRadius: 28
+    width: 9
+    height: 12
+    lifetime: 35
+    frontColor: e6f5ff
+    backColor: 8fa3b5
+    hitEffect: flakExplosion
+  }
+  steel: {
+    type: FlakBulletType
+    speed: 8
+    damage: 28
+    splashDamage: 65
+    splashDamageRadius: 34
+    width: 10
+    height: 14
+    lifetime: 30
+    frontColor: ffffff
+    backColor: 5c768d
+    hitEffect: blastExplosion
+  }
+}
+
+requirements: [
+  copper/110
+  titanium/70
+  steel/55
+  silicon/45
+]
+
+category: turret
+research: air-cannon

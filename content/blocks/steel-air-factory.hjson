@@ -1,0 +1,38 @@
+type: UnitFactory
+name: Стальной военный завод
+description: Производит стальных бомбардировщиков и тяжёлых шагающих роботов.
+size: 3
+hasPower: true
+consumes: {
+  power: 2.0
+}
+
+plans: [
+  {
+    unit: steel-bomber
+    time: 1200
+    requirements: [
+      silicon/30
+      iron/10
+      steel/10
+    ]
+  }
+  {
+    unit: steel-mech
+    time: 1000
+    requirements: [
+      silicon/20
+      iron/15
+      steel/10
+    ]
+  }
+]
+
+requirements: [
+  copper/80
+  lead/60
+  steel/40
+]
+
+category: units
+research: air-factory

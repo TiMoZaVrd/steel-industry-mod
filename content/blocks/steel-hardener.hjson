@@ -1,0 +1,32 @@
+type: GenericCrafter
+name: Закалитель
+description: Закаляет сталь при экстремальной температуре с добавлением железа, кремния и угля, создавая сверхпрочную закалённую сталь.
+size: 3
+hasPower: true
+hasItems: true
+itemCapacity: 20
+craftTime: 90
+craftEffect: smeltsmoke
+updateEffect: generatespark
+
+consumes: {
+  power: 4.5
+  items: [
+    steel/2
+    iron/1
+    silicon/4
+    coal/6
+  ]
+}
+
+outputItem: hardened-steel/1
+
+requirements: [
+  copper/120
+  titanium/80
+  silicon/60
+  steel/50
+]
+
+category: crafting
+research: steel-smelter

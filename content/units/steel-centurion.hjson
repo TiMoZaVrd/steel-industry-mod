@@ -1,0 +1,49 @@
+type: mech
+name: Стальной Центурион
+description: Тяжёлый осадный мех второго поколения. Оснащён энергощитом и спаренными стальными гаубицами, стреляющими разрывными снарядами на большую дистанцию.
+speed: 0.45
+hitSize: 14
+health: 2200
+armor: 10
+rotateSpeed: 2.5
+commandLimit: 8
+
+abilities: [
+  {
+    type: ForceFieldAbility
+    radius: 36
+    regen: 0.6
+    max: 450
+    cooldown: 240
+  }
+]
+
+weapons: [
+  {
+    name: steel-centurion-cannon
+    top: false
+    x: 8
+    y: 1
+    reload: 35
+    recoil: 2.5
+    shake: 1.5
+    ejectEffect: casing2
+    shootSound: artillery
+    bullet: {
+      type: ArtilleryBulletType
+      speed: 3.5
+      damage: 45
+      splashDamage: 75
+      splashDamageRadius: 28
+      width: 11
+      height: 15
+      lifetime: 75
+      frontColor: e1eaf2
+      backColor: 7a8b99
+      hitEffect: flakExplosion
+      despawnEffect: blastExplosion
+    }
+  }
+]
+
+research: steel-mech

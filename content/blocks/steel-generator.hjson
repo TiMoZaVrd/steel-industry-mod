@@ -1,0 +1,31 @@
+type: ConsumeGenerator
+name: Стальная турбина высокого давления
+description: Укреплённый генератор из стали. Сжигает уголь при высоком давлении воды, вырабатывая большое количество энергии.
+size: 3
+powerProduction: 12.5
+itemDuration: 90
+hasItems: true
+hasLiquids: true
+liquidCapacity: 30
+generateEffect: generatespark
+effectChance: 0.05
+
+consumes: {
+  items: [
+    coal/1
+  ]
+  liquid: {
+    liquid: water
+    amount: 0.25
+  }
+}
+
+requirements: [
+  copper/90
+  lead/70
+  iron/50
+  steel/35
+]
+
+category: power
+research: steam-generator

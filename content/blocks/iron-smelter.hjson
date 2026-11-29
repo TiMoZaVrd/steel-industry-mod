@@ -1,0 +1,26 @@
+type: GenericCrafter
+name: Железоплавильная печь
+description: Очищает металлолом с помощью угля для получения железа.
+size: 2
+hasPower: true
+hasItems: true
+craftTime: 50
+craftEffect: smeltsmoke
+
+consumes: {
+  power: 1.0
+  items: [
+    scrap/2
+    coal/1
+  ]
+}
+
+outputItem: iron/1
+
+requirements: [
+  copper/40
+  lead/30
+]
+
+category: crafting
+research: kiln

@@ -1,0 +1,35 @@
+type: LiquidTurret
+name: Вихрь
+description: Пневматическая турель, стреляющая сгустками сжатого воздуха. Отбрасывает врагов назад и не требует твёрдых боеприпасов.
+health: 950
+size: 2
+reload: 22
+range: 190
+rotateSpeed: 6
+shootSound: wind
+
+ammoTypes: {
+  air: {
+    type: BasicBulletType
+    speed: 7.5
+    damage: 32
+    knockback: 4.5
+    width: 12
+    height: 16
+    lifetime: 26
+    frontColor: ffffff
+    backColor: a8e4ff
+    hitEffect: hitLiquid
+    despawnEffect: ripple
+  }
+}
+
+requirements: [
+  copper/60
+  titanium/40
+  steel/25
+  silicon/30
+]
+
+category: turret
+research: air-collector

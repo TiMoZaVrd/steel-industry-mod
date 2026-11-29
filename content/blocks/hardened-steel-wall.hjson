@@ -1,0 +1,15 @@
+type: Wall
+name: Закалённая стальная стена
+description: Сверхпрочная стена из закалённой стали. Обладает высокой бронёй и способна рикошетить вражеские снаряды.
+health: 3400
+size: 1
+armor: 10
+chanceDeflect: 12
+flashHit: true
+
+requirements: [
+  hardened-steel/6
+]
+
+category: defense
+research: large-steel-wall

@@ -1,0 +1,47 @@
+type: flying
+name: Буревестник
+description: Тяжелый стальной бомбардировщик. Сбрасывает мощные фугасные бомбы на наземные цели.
+flying: true
+health: 1400
+armor: 8
+speed: 2.1
+accel: 0.08
+drag: 0.04
+rotateSpeed: 4.5
+hitSize: 13
+engineOffset: 7
+engineSize: 2.8
+targetAir: false
+commandLimit: 6
+circleTarget: true
+
+weapons: [
+  {
+    name: steel-bomb-dropper
+    x: 0
+    y: 0
+    mirror: false
+    reload: 25
+    shootCone: 180
+    ignoreRotation: true
+    ejectEffect: none
+    shootSound: plasmadrop
+    bullet: {
+      type: BombBulletType
+      width: 10
+      height: 14
+      damage: 80
+      splashDamage: 140
+      splashDamageRadius: 40
+      lifetime: 55
+      speed: 1.2
+      frontColor: e1eaf2
+      backColor: 7a8b99
+      despawnEffect: blastExplosion
+      hitEffect: flakExplosion
+    }
+  }
+]
+
+research: horizon
+

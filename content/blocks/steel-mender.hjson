@@ -1,0 +1,35 @@
+type: MendProjector
+name: Стальной регенератор
+description: Восстанавливает прочность окружающих построек. Подача стали значительно ускоряет и усиливает ремонт.
+health: 650
+size: 2
+reload: 180
+range: 96
+healPercent: 14
+phaseBoost: 10
+phaseRangeBoost: 32
+useTime: 300
+hasPower: true
+hasItems: true
+
+consumes: {
+  power: 2.5
+  items: {
+    items: [
+      steel/1
+    ]
+    booster: true
+    optional: true
+  }
+}
+
+requirements: [
+  copper/70
+  lead/50
+  iron/40
+  steel/30
+  silicon/35
+]
+
+category: effect
+research: mend-projector

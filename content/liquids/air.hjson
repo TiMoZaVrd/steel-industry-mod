@@ -1,0 +1,8 @@
+name: Сжатый воздух
+description: Очищенный и сжатый атмосферный воздух. Используется для охлаждения, пневматики и химического синтеза.
+gas: true
+color: d4f0ff
+flammability: 0
+temperature: 0.5
+viscosity: 0.2
+research: water

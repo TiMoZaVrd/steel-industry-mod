@@ -1,0 +1,15 @@
+type: Wall
+name: Большая закалённая стальная стена
+description: Массивная бастионная стена из закалённой стали. Выдерживает жесточайший обстрел и отражает снаряды.
+health: 13600
+size: 2
+armor: 10
+chanceDeflect: 12
+flashHit: true
+
+requirements: [
+  hardened-steel/24
+]
+
+category: defense
+research: hardened-steel-wall
