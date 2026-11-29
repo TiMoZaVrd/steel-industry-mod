@@ -1,0 +1,76 @@
+type: legs
+name: Стальной Джаггернаут
+description: Тяжёлый шестиногий штурмовой паук третьего поколения из закалённой стали. Перешагивает через стены, прикрыт силовым щитом и вооружён спаренными рельсовыми гаубицами.
+speed: 0.55
+hitSize: 24
+health: 5800
+armor: 14
+rotateSpeed: 2.2
+commandLimit: 6
+
+legCount: 6
+legLength: 28
+legBaseOffset: 8
+legMoveSpace: 1.4
+legSplashDamage: 25
+legSplashRange: 18
+allowLegStep: true
+hovering: true
+groundLayer: 75
+
+abilities: [
+  {
+    type: ForceFieldAbility
+    radius: 56
+    regen: 1.0
+    max: 900
+    cooldown: 300
+  }
+]
+
+weapons: [
+  {
+    name: steel-juggernaut-gun
+    top: true
+    x: 6
+    y: -2
+    reload: 40
+    recoil: 3
+    shake: 2
+    ejectEffect: casing3
+    shootSound: artillery
+    bullet: {
+      type: ArtilleryBulletType
+      speed: 4.5
+      damage: 70
+      splashDamage: 120
+      splashDamageRadius: 36
+      width: 13
+      height: 17
+      lifetime: 65
+      frontColor: 9cb8d4
+      backColor: 4b5a69
+      hitEffect: blastExplosion
+      despawnEffect: blastExplosion
+    }
+  }
+  {
+    name: steel-juggernaut-laser
+    top: true
+    x: 4
+    y: 4
+    reload: 18
+    recoil: 1
+    shootSound: lasershoot
+    bullet: {
+      type: LaserBoltBulletType
+      speed: 7.0
+      damage: 32
+      width: 3
+      height: 10
+      lifetime: 32
+      frontColor: ffe8b3
+      backColor: f4ba6e
+    }
+  }
+]

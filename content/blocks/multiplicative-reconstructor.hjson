@@ -1,0 +1,11 @@
+upgrades: [
+  [mace, fortress]
+  [atrax, spiroct]
+  [pulsar, quasar]
+  [horizon, zenith]
+  [poly, mega]
+  [minke, bryde]
+  [oxynoe, cyerce]
+  [steel-centurion, steel-juggernaut]
+  [steel-interceptor, steel-dreadnought]
+]

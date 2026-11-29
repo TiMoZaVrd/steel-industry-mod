@@ -1,0 +1,52 @@
+type: flying
+name: Курьер
+description: Многоцелевой инженерно-транспортный дрон из стали и кремния. Автоматически помогает строить здания, чинит повреждённые блоки и добывает ресурсы.
+flying: true
+isEnemy: false
+controller: BuilderAI
+defaultCommand: rebuild
+health: 380
+armor: 5
+speed: 3.4
+accel: 0.12
+drag: 0.05
+rotateSpeed: 7.0
+hitSize: 10
+engineOffset: 6
+engineSize: 2.2
+itemCapacity: 100
+
+buildSpeed: 1.8
+mineTier: 3
+mineSpeed: 3.2
+mineItems: [
+  copper
+  lead
+  coal
+  titanium
+]
+
+weapons: [
+  {
+    name: none
+    x: 0
+    y: 4
+    reload: 18
+    recoil: 0
+    shootSound: lasershoot
+    bullet: {
+      type: LaserBoltBulletType
+      speed: 5.5
+      damage: 14
+      healPercent: 4.5
+      collidesTeam: true
+      width: 2.5
+      height: 8
+      lifetime: 30
+      frontColor: ffe8b3
+      backColor: f4ba6e
+    }
+  }
+]
+
+research: hardened-miner

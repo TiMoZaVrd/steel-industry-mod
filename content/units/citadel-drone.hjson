@@ -1,0 +1,61 @@
+type: flying
+name: Омега
+description: Элитный командный дрон Ядра: Цитадель. Обладает высокой скоростью строительства, персональным силовым щитом и полем ремонта союзников.
+flying: true
+isEnemy: false
+lowAltitude: true
+health: 480
+armor: 5
+speed: 3.4
+accel: 0.12
+drag: 0.05
+rotateSpeed: 7.0
+hitSize: 14
+engineOffset: 6.5
+engineSize: 2.2
+
+buildSpeed: 2.2
+mineTier: 4
+mineSpeed: 9.0
+itemCapacity: 110
+
+abilities: [
+  {
+    type: ForceFieldAbility
+    radius: 36
+    regen: 1.0
+    max: 350
+    cooldown: 240
+  }
+  {
+    type: RepairFieldAbility
+    amount: 35
+    reload: 120
+    range: 80
+  }
+]
+
+weapons: [
+  {
+    name: citadel-drone-gun
+    x: 5.5
+    y: 2
+    reload: 14
+    ejectEffect: none
+    shootSound: lasershoot
+    bullet: {
+      type: LaserBoltBulletType
+      speed: 6.0
+      damage: 16
+      healPercent: 4.5
+      collidesTeam: true
+      width: 2
+      height: 8
+      lifetime: 28
+      frontColor: ffe8b3
+      backColor: f4ba6e
+    }
+  }
+]
+
+research: gamma

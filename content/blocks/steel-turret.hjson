@@ -7,6 +7,13 @@ reload: 15
 range: 180
 rotateSpeed: 6
 shootSound: shootBig
+coolantMultiplier: 1.5
+consumes: {
+  coolant: {
+    amount: 0.15
+  }
+}
+
 
 ammoTypes: {
   steel: {

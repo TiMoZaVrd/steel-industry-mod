@@ -1,0 +1,13 @@
+type: Wall
+name: Железная стена
+description: Прочная защитная стена из железа. Надёжнее медной, но уступает титановой и стальной.
+health: 380
+armor: 2
+size: 1
+
+requirements: [
+  iron/6
+]
+
+category: defense
+research: copper-wall

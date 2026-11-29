@@ -7,4 +7,5 @@ upgrades: [
   [risso, minke]
   [retusa, oxynoe]
   [steel-mech, steel-centurion]
+  [steel-bomber, steel-interceptor]
 ]

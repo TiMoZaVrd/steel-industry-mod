@@ -1,0 +1,27 @@
+type: flying
+name: Магнетит
+description: Усиленный промышленный дрон из закалённой стали. Вдвое быстрее обычного Моно добывает медь, свинец и уголь.
+flying: true
+isEnemy: false
+controller: MinerAI
+defaultCommand: mine
+health: 360
+armor: 5
+speed: 2.5
+accel: 0.1
+drag: 0.04
+rotateSpeed: 5.5
+hitSize: 10
+engineOffset: 6
+engineSize: 2.0
+
+mineTier: 2
+mineSpeed: 3.0
+mineItems: [
+  copper
+  lead
+  coal
+]
+itemCapacity: 40
+
+research: mono

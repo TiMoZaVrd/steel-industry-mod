@@ -1,37 +1,57 @@
 type: UnitFactory
 name: Стальной военный завод
-description: Производит стальных бомбардировщиков и тяжёлых шагающих роботов.
+description: Собирает бронированные боевые единицы и промышленных дронов из стали, железа и кремния.
 size: 3
 hasPower: true
+hasItems: true
+itemCapacity: 120
+
 consumes: {
-  power: 2.0
+  power: 3.0
 }
 
 plans: [
   {
     unit: steel-bomber
-    time: 1200
     requirements: [
-      silicon/30
-      iron/10
-      steel/10
+      steel/30
+      silicon/20
+      iron/15
     ]
+    time: 1200
   }
   {
     unit: steel-mech
-    time: 1000
     requirements: [
-      silicon/20
-      iron/15
-      steel/10
+      steel/35
+      iron/25
+      silicon/15
     ]
+    time: 1350
+  }
+  {
+    unit: hardened-miner
+    requirements: [
+      hardened-steel/35
+      silicon/45
+    ]
+    time: 1800
+  }
+  {
+    unit: steel-carrier
+    requirements: [
+      steel/30
+      silicon/40
+    ]
+    time: 1500
   }
 ]
 
 requirements: [
-  copper/80
-  lead/60
+  copper/100
+  lead/80
   steel/40
+  silicon/30
 ]
 
 category: units

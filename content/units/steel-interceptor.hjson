@@ -1,0 +1,62 @@
+type: flying
+name: Штормовой Ястреб
+description: Тяжёлый стальной штурмовик второго поколения. Оснащён скорострельными трёхствольными пушками и сбрасывает разрывные бомбы.
+flying: true
+health: 1200
+armor: 7
+speed: 3.1
+accel: 0.09
+drag: 0.04
+rotateSpeed: 4.5
+hitSize: 15
+engineOffset: 10
+engineSize: 3.2
+itemCapacity: 40
+commandLimit: 8
+
+weapons: [
+  {
+    name: steel-interceptor-gun
+    x: 6
+    y: 3
+    reload: 6
+    inaccuracy: 3
+    ejectEffect: casing1
+    shootSound: shoot
+    bullet: {
+      type: BasicBulletType
+      speed: 7.0
+      damage: 18
+      width: 6
+      height: 11
+      lifetime: 30
+      frontColor: e1eaf2
+      backColor: 7a8b99
+    }
+  }
+  {
+    name: none
+    x: 0
+    y: -2
+    reload: 38
+    minShootVelocity: 1.0
+    shootSound: plasmadrop
+    bullet: {
+      type: BombBulletType
+      width: 12
+      height: 15
+      damage: 50
+      splashDamage: 95
+      splashDamageRadius: 34
+      lifetime: 55
+      frontColor: f4ba6e
+      backColor: 7a8b99
+      hitEffect: flakExplosion
+      despawnEffect: blastExplosion
+      status: burning
+      statusDuration: 180
+    }
+  }
+]
+
+research: steel-bomber

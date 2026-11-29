@@ -1,0 +1,13 @@
+type: Wall
+name: Большая железная стена
+description: Усиленная секция железной стены 2×2. Обеспечивает надёжную защиту периметра на ранних этапах.
+health: 1520
+armor: 3
+size: 2
+
+requirements: [
+  iron/24
+]
+
+category: defense
+research: iron-wall

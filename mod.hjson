@@ -1,6 +1,6 @@
-name: "my-mod"
-displayName: "Мой первый мод"
-author: "Ваше Имя"
-description: "Описание моего мода."
-version: "1.0"
-minGameVersion: "146"
+name: iron-industry
+displayName: "[orange]Железная и Стальная Индустрия[white]"
+author: TiMoZaVrd
+description: "Крупное промышленное и военное дополнение: железо, сталь, закалённая сталь, сжатый воздух, ядро Цитадель, 7 новых боевых и промышленных юнитов (до Т3), турели, стены и заводы."
+version: "1.1"
+minGameVersion: 146

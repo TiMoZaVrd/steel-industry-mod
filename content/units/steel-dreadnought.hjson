@@ -1,0 +1,104 @@
+type: flying
+name: Небесный Дредноут
+description: Тяжёлый бронированный воздушный крейсер третьего поколения из закалённой стали. Вооружён спаренными автопушками, ракетными установками и оснащён силовым щитом.
+flying: true
+health: 3400
+armor: 11
+speed: 2.1
+accel: 0.06
+drag: 0.03
+rotateSpeed: 2.5
+hitSize: 22
+engineOffset: 15
+engineSize: 4.5
+itemCapacity: 80
+commandLimit: 6
+
+abilities: [
+  {
+    type: ForceFieldAbility
+    radius: 46
+    regen: 0.8
+    max: 650
+    cooldown: 300
+  }
+]
+
+weapons: [
+  {
+    name: steel-dreadnought-cannon
+    top: true
+    x: 6
+    y: 3
+    reload: 24
+    recoil: 2
+    ejectEffect: casing2
+    shootSound: bang
+    bullet: {
+      type: BasicBulletType
+      speed: 7.5
+      damage: 24
+      splashDamage: 15
+      splashDamageRadius: 18
+      width: 8
+      height: 13
+      lifetime: 36
+      frontColor: e1eaf2
+      backColor: 7a8b99
+      hitEffect: flakExplosion
+    }
+  }
+  {
+    name: steel-dreadnought-cannon
+    top: true
+    x: 10
+    y: 1
+    reload: 24
+    recoil: 2
+    ejectEffect: casing2
+    shootSound: bang
+    bullet: {
+      type: BasicBulletType
+      speed: 7.5
+      damage: 24
+      splashDamage: 15
+      splashDamageRadius: 18
+      width: 8
+      height: 13
+      lifetime: 36
+      frontColor: e1eaf2
+      backColor: 7a8b99
+      hitEffect: flakExplosion
+    }
+  }
+  {
+    name: steel-dreadnought-missile
+    top: true
+    x: 3.5
+    y: 8
+    reload: 55
+    recoil: 2
+    inaccuracy: 6
+    shootSound: missile
+    shoot: {
+      shots: 2
+      shotDelay: 6
+    }
+    bullet: {
+      type: MissileBulletType
+      speed: 5.5
+      damage: 32
+      splashDamage: 50
+      splashDamageRadius: 28
+      width: 8
+      height: 12
+      lifetime: 52
+      homingPower: 0.08
+      frontColor: ffe8b3
+      backColor: f4ba6e
+      trailColor: f4ba6e
+      hitEffect: blastExplosion
+      despawnEffect: blastExplosion
+    }
+  }
+]

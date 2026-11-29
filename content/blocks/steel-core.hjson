@@ -1,0 +1,21 @@
+type: CoreBlock
+name: Ядро: Цитадель
+description: Сверхпрочный командный центр из стали, кинетики и фазовой ткани. Выпускает элитного командного дрона Омега.
+size: 6
+health: 12000
+armor: 12
+itemCapacity: 18000
+unitCapModifier: 32
+unitType: citadel-drone
+thrusterLength: 10
+alwaysUnlocked: true
+
+requirements: [
+  steel/1500
+  surge-alloy/800
+  thorium/1200
+  phase-fabric/600
+]
+
+category: effect
+research: core-nucleus
