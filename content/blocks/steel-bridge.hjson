@@ -1,0 +1,22 @@
+type: ItemBridge
+name: Стальной транспортный мостик
+description: Усиленный высокоскоростной мостовой конвейер из стали. Перебрасывает ресурсы через препятствия на дистанцию до 7 клеток быстрее обычного моста.
+health: 160
+armor: 4
+range: 7
+transportTime: 2.5
+itemCapacity: 16
+bufferCapacity: 16
+fadeIn: true
+moveArrows: true
+pulse: true
+arrowSpacing: 6
+
+requirements: [
+  steel/8
+  iron/6
+  silicon/4
+]
+
+category: distribution
+research: bridge-conveyor

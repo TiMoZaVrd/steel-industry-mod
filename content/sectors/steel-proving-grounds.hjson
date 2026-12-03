@@ -1,0 +1,16 @@
+name: Стальной Полигон
+description: Сверхсложный испытательный полигон на Серпуло. Выдержите 80 волн непрерывного штурма армад Т3–Т5 и финальный натиск Стальных Джаггернаутов.
+planet: serpulo
+sector: 39
+difficulty: 10
+captureWave: 80
+addStartingItems: true
+allowLaunchLoadout: true
+
+research: {
+  parent: frozenForest
+  objectives: [
+    steel-turret
+    steel-railgun
+  ]
+}

@@ -1,0 +1,60 @@
+type: GenericCrafter
+name: Урановая центрифуга
+description: Высокоскоростной газовый сепаратор из закалённой стали. Обогащает торий в присутствии свинца и криогенного охлаждения для получения урана.
+size: 3
+health: 850
+armor: 5
+hasPower: true
+hasItems: true
+hasLiquids: true
+itemCapacity: 20
+liquidCapacity: 24
+craftTime: 90
+craftEffect: smeltsmoke
+updateEffect: none
+
+drawer: {
+  type: DrawMulti
+  drawers: [
+    {
+      type: DrawDefault
+    }
+    {
+      type: DrawRegion
+      suffix: -rotator
+      spinSprite: true
+      rotateSpeed: 6
+    }
+    {
+      type: DrawRegion
+      suffix: -top
+    }
+  ]
+}
+
+consumes: {
+  power: 4.0
+  items: {
+    items: [
+      thorium/3
+      lead/2
+    ]
+  }
+  liquid: {
+    liquid: cryofluid
+    amount: 0.15
+  }
+}
+
+outputItem: uranium/1
+
+requirements: [
+  steel/80
+  hardened-steel/40
+  titanium/60
+  silicon/70
+  thorium/50
+]
+
+category: crafting
+research: thorium-reactor

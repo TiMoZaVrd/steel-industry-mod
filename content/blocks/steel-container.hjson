@@ -1,0 +1,16 @@
+type: StorageBlock
+name: Стальной контейнер
+description: Усиленный промышленный склад 2×2 из стали. Вмещает больше ресурсов, чем обычный контейнер, и расширяет запас ядра при установке вплотную.
+size: 2
+health: 650
+armor: 5
+itemCapacity: 500
+
+requirements: [
+  steel/60
+  iron/40
+  titanium/20
+]
+
+category: effect
+research: container

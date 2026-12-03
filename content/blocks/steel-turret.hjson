@@ -28,6 +28,23 @@ ammoTypes: {
     shootEffect: shootSmall
     smokeEffect: shootSmallSmoke
   }
+    uranium: {
+    type: BasicBulletType
+    speed: 8.5
+    damage: 42
+    pierce: true
+    pierceCap: 2
+    pierceArmor: true
+    width: 7
+    height: 12
+    lifetime: 30
+    ammoMultiplier: 4
+    frontColor: c7ffc2
+    backColor: 74e868
+    status: corroded
+    statusDuration: 180
+    hitEffect: hitBulletSmall
+  }
 }
 
 requirements: [

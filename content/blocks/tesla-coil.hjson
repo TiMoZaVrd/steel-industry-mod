@@ -1,0 +1,52 @@
+type: PowerTurret
+name: Тесла-Катушка
+description: Высоковольтная башня 2×2 из стали и меди. Генерирует дуговые разряды, которые поражают сразу несколько ближайших целей цепными молниями.
+size: 2
+health: 1150
+armor: 5
+range: 175
+reload: 32
+recoil: 0
+rotateSpeed: 10
+shootSound: spark
+shootCone: 360
+coolantMultiplier: 1.4
+
+drawer: {
+  type: DrawTurret
+  basePrefix: block-
+}
+
+
+shoot: {
+  shots: 3
+  shotDelay: 2
+}
+
+consumes: {
+  power: 6.5
+  coolant: {
+    amount: 0.2
+  }
+}
+
+shootType: {
+  type: LightningBulletType
+  damage: 36
+  lightningLength: 24
+  lightningLengthRand: 8
+  lightningColor: 7ec8ff
+  status: shocked
+  statusDuration: 90
+  hitEffect: hitLancer
+}
+
+requirements: [
+  steel/70
+  copper/120
+  lead/90
+  silicon/65
+]
+
+category: turret
+research: lancer

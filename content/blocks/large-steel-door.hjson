@@ -1,0 +1,17 @@
+type: Door
+name: Большая стальная дверь
+description: Массивные автоматические броневорота 2×2 из закалённой стали. Пропускают союзную тяжёлую технику, включая Стальных Джаггернаутов, но надёжно блокируют врагов.
+size: 2
+health: 2600
+armor: 12
+openfx: dooropenlarge
+closefx: doorcloselarge
+
+requirements: [
+  steel/24
+  hardened-steel/12
+  silicon/8
+]
+
+category: defense
+research: door-large

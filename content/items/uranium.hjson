@@ -1,0 +1,9 @@
+name: Уран
+description: Обогащённый радиоактивный металл. Синтезируется в центрифугах и применяется в ядерных реакторах и высокопробивных снарядах.
+color: 74e868
+radioactivity: 1.5
+explosiveness: 0.4
+flammability: 0.0
+charge: 0.2
+cost: 1.4
+research: thorium
