@@ -1,0 +1,31 @@
+type: UnitFactory
+name: Стальная морская верфь
+description: Строит бронированные стальные катера на глубокой и мелкой воде.
+size: 3
+health: 650
+armor: 5
+floating: true
+
+consumes: {
+  power: 1.5
+}
+
+plans: [
+  {
+    unit: steel-boat
+    time: 900
+    requirements: [
+      steel/25
+      silicon/15
+    ]
+  }
+]
+
+requirements: [
+  steel/80
+  lead/90
+  silicon/60
+]
+
+category: units
+research: naval-factory

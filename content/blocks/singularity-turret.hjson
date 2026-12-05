@@ -1,0 +1,67 @@
+type: ItemTurret
+name: Аннигилятор «Сингулярность»
+description: Сверхтяжёлая гравитационная башня 4×4. Стреляет нестабильными сгустками антиматерии, которые порождают мини-сингулярность, нанося колоссальный урон по площади и поражая врагов фиолетовыми молниями.
+size: 4
+health: 4800
+armor: 16
+range: 420
+reload: 110
+recoil: 5
+shake: 4
+rotateSpeed: 2.2
+shootSound: plasmaboom
+coolantMultiplier: 1.6
+targetAir: true
+targetGround: true
+
+drawer: {
+  type: DrawTurret
+  baseName: block-4
+}
+
+ammoTypes: {
+  antimatter: {
+    type: BasicBulletType
+    speed: 6.0
+    damage: 450
+    splashDamage: 950
+    splashDamageRadius: 85
+    width: 20
+    height: 24
+    lifetime: 70
+    ammoMultiplier: 1
+    frontColor: ffffff
+    backColor: d966ff
+    trailColor: d966ff
+    trailWidth: 4.5
+    trailLength: 18
+    lightning: 6
+    lightningDamage: 90
+    lightningLength: 24
+    lightningColor: d966ff
+    status: sapped
+    statusDuration: 360
+    hitEffect: massiveExplosion
+    despawnEffect: blastExplosion
+    hitSound: explosionbig
+  }
+}
+
+consumes: {
+  power: 12.0
+  coolant: {
+    amount: 0.4
+  }
+}
+
+requirements: [
+  steel/320
+  hardened-steel/200
+  surge-alloy/140
+  phase-fabric/110
+  silicon/260
+  antimatter/25
+]
+
+category: turret
+research: uranium-cannon

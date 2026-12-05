@@ -1,0 +1,22 @@
+type: Wall
+name: Стена из антиматерии
+description: Сверхпрочный барьер 1×1 из закалённой стали со стабилизированным полем антиматерии. Поглощает колоссальный урон и гарантированно бьёт атакующих дуговыми молниями при каждом попадании.
+size: 1
+health: 1500
+armor: 16
+lightningChance: 1.0
+lightningDamage: 45
+lightningLength: 22
+lightningColor: d966ff
+chanceDeflect: 15
+flashHit: true
+flashColor: d966ff
+
+requirements: [
+  hardened-steel/6
+  surge-alloy/4
+  antimatter/1
+]
+
+category: defense
+research: surge-wall-large

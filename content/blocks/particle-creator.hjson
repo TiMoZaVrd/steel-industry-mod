@@ -1,0 +1,66 @@
+type: GenericCrafter
+name: Создатель частиц
+description: Колоссальный коллайдер 5×5, удерживающий микроскопическую чёрную дыру в магнитном поле. Поглощает огромное количество энергии и редких ресурсов для синтеза антиматерии.
+size: 5
+health: 4500
+armor: 15
+hasPower: true
+hasItems: true
+hasLiquids: true
+itemCapacity: 60
+liquidCapacity: 80
+craftTime: 240
+craftEffect: lancerLaserChargeBegin
+updateEffect: lancerLaserCharge
+updateEffect: lancerLaserCharge
+ambientSound: pulse
+ambientSoundVolume: 0.15
+
+drawer: {
+  type: DrawMulti
+  drawers: [
+    {
+      type: DrawDefault
+    }
+    {
+      type: DrawRegion
+      suffix: -vortex
+      spinSprite: true
+      rotateSpeed: 5
+    }
+    {
+      type: DrawRegion
+      suffix: -core
+    }
+  ]
+}
+
+consumes: {
+  power: 28.0
+  items: {
+    items: [
+      uranium/4
+      hardened-steel/4
+      surge-alloy/3
+      phase-fabric/3
+    ]
+  }
+  liquid: {
+    liquid: cryofluid
+    amount: 0.6
+  }
+}
+
+outputItem: antimatter/1
+
+requirements: [
+  steel/400
+  hardened-steel/250
+  surge-alloy/180
+  phase-fabric/150
+  silicon/350
+  thorium/250
+]
+
+category: crafting
+research: uranium-centrifuge

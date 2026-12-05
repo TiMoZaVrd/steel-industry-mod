@@ -1,0 +1,64 @@
+type: ItemTurret
+name: Урановая пушка «Атом»
+description: Тяжёлая артиллерийская установка 3×3 из закалённой стали. Ведёт огонь тактическими урановыми снарядами, вызывающими мощный радиационный взрыв по площади.
+size: 3
+health: 2200
+armor: 10
+range: 340
+reload: 95
+recoil: 4
+shake: 2
+rotateSpeed: 2.8
+shootSound: artillery
+coolantMultiplier: 1.5
+targetAir: true
+targetGround: true
+
+drawer: {
+  type: DrawTurret
+  baseName: block-3
+}
+
+ammoTypes: {
+  uranium: {
+    type: ArtilleryBulletType
+    speed: 4.5
+    damage: 140
+    splashDamage: 380
+    splashDamageRadius: 68
+    width: 16
+    height: 22
+    lifetime: 76
+    ammoMultiplier: 2
+    frontColor: c7ffc2
+    backColor: 74e868
+    trailColor: 74e868
+    trailWidth: 3.5
+    trailLength: 14
+    status: corroded
+    statusDuration: 360
+    makeFire: true
+    incendChance: 0.8
+    incendSpread: 18
+    hitEffect: massiveExplosion
+    despawnEffect: blastExplosion
+    hitSound: explosionbig
+  }
+}
+
+consumes: {
+  coolant: {
+    amount: 0.3
+  }
+}
+
+requirements: [
+  steel/160
+  hardened-steel/95
+  titanium/110
+  silicon/120
+  thorium/80
+]
+
+category: turret
+research: spectre
